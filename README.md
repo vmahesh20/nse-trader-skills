@@ -22,6 +22,7 @@ A modified version of **[day-trader-skill](https://github.com/Jakeschincariol/da
 | `/trader-budget` | "how many shares" | Sizes the position from your max loss, budget and cash buffer |
 | `/trader-broker` | "place the order" | Order ticket for Zerodha (Kite MCP) or Dhan (DhanHQ MCP); paper by default; never without your yes |
 | `/trader-alerts` | "alert me when", "is the market open" | Price, stop, target, opening bell and 3:10 PM square-off alerts |
+| `/trader-tradingview` | "verify on TradingView" | Re-checks the final pick's entry, stop and target on TradingView desktop bars before sizing (personal use) |
 
 ## Two modes: intraday and swing
 
