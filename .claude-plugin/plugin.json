@@ -1,6 +1,6 @@
 {
   "name": "nse-trader-skills",
-  "description": "Claude skills for NSE intraday and swing trading: ORB and swing scanners, news, entry, exit, Time Machine odds, swing backtest, risk manager, position sizing, Zerodha/Dhan order tickets (paper by default) and alerts. IST hours, NSE holidays, Rs.",
+  "description": "Claude skills for NSE intraday and swing trading: ORB and swing scanners, news, entry, exit, Time Machine odds, swing backtest, risk manager, position sizing, Zerodha/Dhan order tickets (paper by default), alerts and TradingView verification. IST hours, NSE holidays, Rs.",
   "version": "1.0.0",
   "author": {
     "name": "Algo Traders Tamil",
