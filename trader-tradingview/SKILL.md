@@ -5,6 +5,8 @@ description: TradingView mode for the NSE trader skills. Re-checks the final pic
 
 # TradingView mode (personal use)
 
+**Why:** Yahoo data can be delayed or have gaps, so the prices you trade on should come from TradingView.
+
 Scans stay on Yahoo/NSE (496 stocks cannot be pulled from TradingView one chart at a time). This skill
 re-checks only the **final picks** on TradingView bars, so every trade that reaches sizing uses
 TradingView prices. Personal use only: TradingView's terms forbid automated data extraction for
